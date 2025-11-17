@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/WebApp/">
+    <Project Path="Portal/Portal.esproj">
+      <Build />
+      <Deploy />
+    </Project>
+  </Folder>
+  <Project Path="Payments.Api/Payments.Api.csproj" />
+  <Project Path="Payments.Application/Payments.Application.csproj" Id="38751a1b-b7a5-4d7f-b31e-ca98047cbab9" />
+  <Project Path="Payments.Domain/Payments.Domain.csproj" Id="5e06f0cf-5f32-42fc-8843-a97810a77291" />
+  <Project Path="Payments.Infrastructure/Payments.Infrastructure.csproj" Id="61d1a1df-5e5d-40ea-a514-e29bc3d5579e" />
+</Solution>
