@@ -1,12 +1,394 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{34A791DF-90A5-A54A-930E-BD57497A092B}|Payments.Api\\Payments.Api.csproj|c:\\users\\dell\\source\\repos\\paymentsportal\\paymentsportal\\payments.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{34A791DF-90A5-A54A-930E-BD57497A092B}|Payments.Api\\Payments.Api.csproj|solutionrelative:payments.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34A791DF-90A5-A54A-930E-BD57497A092B}|Payments.Api\\Payments.Api.csproj|c:\\users\\dell\\source\\repos\\paymentsportal\\paymentsportal\\payments.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{34A791DF-90A5-A54A-930E-BD57497A092B}|Payments.Api\\Payments.Api.csproj|solutionrelative:payments.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34A791DF-90A5-A54A-930E-BD57497A092B}|Payments.Api\\Payments.Api.csproj|c:\\users\\dell\\source\\repos\\paymentsportal\\paymentsportal\\payments.api\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34A791DF-90A5-A54A-930E-BD57497A092B}|Payments.Api\\Payments.Api.csproj|solutionrelative:payments.api\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34A791DF-90A5-A54A-930E-BD57497A092B}|Payments.Api\\Payments.Api.csproj|c:\\users\\dell\\source\\repos\\paymentsportal\\paymentsportal\\payments.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34A791DF-90A5-A54A-930E-BD57497A092B}|Payments.Api\\Payments.Api.csproj|solutionrelative:payments.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E06F0CF-5F32-42FC-8843-A97810A77291}|Payments.Domain\\Payments.Domain.csproj|c:\\users\\dell\\source\\repos\\paymentsportal\\paymentsportal\\payments.domain\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E06F0CF-5F32-42FC-8843-A97810A77291}|Payments.Domain\\Payments.Domain.csproj|solutionrelative:payments.domain\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E06F0CF-5F32-42FC-8843-A97810A77291}|Payments.Domain\\Payments.Domain.csproj|c:\\users\\dell\\source\\repos\\paymentsportal\\paymentsportal\\payments.domain\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E06F0CF-5F32-42FC-8843-A97810A77291}|Payments.Domain\\Payments.Domain.csproj|solutionrelative:payments.domain\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38751A1B-B7A5-4D7F-B31E-CA98047CBAB9}|Payments.Application\\Payments.Application.csproj|c:\\users\\dell\\source\\repos\\paymentsportal\\paymentsportal\\payments.application\\dtos\\paymentupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38751A1B-B7A5-4D7F-B31E-CA98047CBAB9}|Payments.Application\\Payments.Application.csproj|solutionrelative:payments.application\\dtos\\paymentupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38751A1B-B7A5-4D7F-B31E-CA98047CBAB9}|Payments.Application\\Payments.Application.csproj|c:\\users\\dell\\source\\repos\\paymentsportal\\paymentsportal\\payments.application\\dtos\\paymentresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38751A1B-B7A5-4D7F-B31E-CA98047CBAB9}|Payments.Application\\Payments.Application.csproj|solutionrelative:payments.application\\dtos\\paymentresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38751A1B-B7A5-4D7F-B31E-CA98047CBAB9}|Payments.Application\\Payments.Application.csproj|c:\\users\\dell\\source\\repos\\paymentsportal\\paymentsportal\\payments.application\\dtos\\paymentcreaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38751A1B-B7A5-4D7F-B31E-CA98047CBAB9}|Payments.Application\\Payments.Application.csproj|solutionrelative:payments.application\\dtos\\paymentcreaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38751A1B-B7A5-4D7F-B31E-CA98047CBAB9}|Payments.Application\\Payments.Application.csproj|c:\\users\\dell\\source\\repos\\paymentsportal\\paymentsportal\\payments.application\\contracts\\ipaymentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38751A1B-B7A5-4D7F-B31E-CA98047CBAB9}|Payments.Application\\Payments.Application.csproj|solutionrelative:payments.application\\contracts\\ipaymentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38751A1B-B7A5-4D7F-B31E-CA98047CBAB9}|Payments.Application\\Payments.Application.csproj|c:\\users\\dell\\source\\repos\\paymentsportal\\paymentsportal\\payments.application\\contracts\\ipaymentsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38751A1B-B7A5-4D7F-B31E-CA98047CBAB9}|Payments.Application\\Payments.Application.csproj|solutionrelative:payments.application\\contracts\\ipaymentsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38751A1B-B7A5-4D7F-B31E-CA98047CBAB9}|Payments.Application\\Payments.Application.csproj|c:\\users\\dell\\source\\repos\\paymentsportal\\paymentsportal\\payments.application\\contracts\\ipaymentsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38751A1B-B7A5-4D7F-B31E-CA98047CBAB9}|Payments.Application\\Payments.Application.csproj|solutionrelative:payments.application\\contracts\\ipaymentsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38751A1B-B7A5-4D7F-B31E-CA98047CBAB9}|Payments.Application\\Payments.Application.csproj|c:\\users\\dell\\source\\repos\\paymentsportal\\paymentsportal\\payments.application\\contracts\\ipaymentreferencegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38751A1B-B7A5-4D7F-B31E-CA98047CBAB9}|Payments.Application\\Payments.Application.csproj|solutionrelative:payments.application\\contracts\\ipaymentreferencegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61D1A1DF-5E5D-40EA-A514-E29BC3D5579E}|Payments.Infrastructure\\Payments.Infrastructure.csproj|c:\\users\\dell\\source\\repos\\paymentsportal\\paymentsportal\\payments.infrastructure\\payments.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{61D1A1DF-5E5D-40EA-A514-E29BC3D5579E}|Payments.Infrastructure\\Payments.Infrastructure.csproj|solutionrelative:payments.infrastructure\\payments.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E06F0CF-5F32-42FC-8843-A97810A77291}|Payments.Domain\\Payments.Domain.csproj|c:\\users\\dell\\source\\repos\\paymentsportal\\paymentsportal\\payments.domain\\payments.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5E06F0CF-5F32-42FC-8843-A97810A77291}|Payments.Domain\\Payments.Domain.csproj|solutionrelative:payments.domain\\payments.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38751A1B-B7A5-4D7F-B31E-CA98047CBAB9}|Payments.Application\\Payments.Application.csproj|c:\\users\\dell\\source\\repos\\paymentsportal\\paymentsportal\\payments.application\\payments.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{38751A1B-B7A5-4D7F-B31E-CA98047CBAB9}|Payments.Application\\Payments.Application.csproj|solutionrelative:payments.application\\payments.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34A791DF-90A5-A54A-930E-BD57497A092B}|Payments.Api\\Payments.Api.csproj|c:\\users\\dell\\source\\repos\\paymentsportal\\paymentsportal\\payments.api\\payments.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{34A791DF-90A5-A54A-930E-BD57497A092B}|Payments.Api\\Payments.Api.csproj|solutionrelative:payments.api\\payments.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61D1A1DF-5E5D-40EA-A514-E29BC3D5579E}|Payments.Infrastructure\\Payments.Infrastructure.csproj|c:\\users\\dell\\source\\repos\\paymentsportal\\paymentsportal\\payments.infrastructure\\repositories\\paymentsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61D1A1DF-5E5D-40EA-A514-E29BC3D5579E}|Payments.Infrastructure\\Payments.Infrastructure.csproj|solutionrelative:payments.infrastructure\\repositories\\paymentsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61D1A1DF-5E5D-40EA-A514-E29BC3D5579E}|Payments.Infrastructure\\Payments.Infrastructure.csproj|c:\\users\\dell\\source\\repos\\paymentsportal\\paymentsportal\\payments.infrastructure\\services\\paymentreferencegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61D1A1DF-5E5D-40EA-A514-E29BC3D5579E}|Payments.Infrastructure\\Payments.Infrastructure.csproj|solutionrelative:payments.infrastructure\\services\\paymentreferencegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61D1A1DF-5E5D-40EA-A514-E29BC3D5579E}|Payments.Infrastructure\\Payments.Infrastructure.csproj|c:\\users\\dell\\source\\repos\\paymentsportal\\paymentsportal\\payments.infrastructure\\persistence\\paymentsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61D1A1DF-5E5D-40EA-A514-E29BC3D5579E}|Payments.Infrastructure\\Payments.Infrastructure.csproj|solutionrelative:payments.infrastructure\\persistence\\paymentsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38751A1B-B7A5-4D7F-B31E-CA98047CBAB9}|Payments.Application\\Payments.Application.csproj|c:\\users\\dell\\source\\repos\\paymentsportal\\paymentsportal\\payments.application\\services\\paymentsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38751A1B-B7A5-4D7F-B31E-CA98047CBAB9}|Payments.Application\\Payments.Application.csproj|solutionrelative:payments.application\\services\\paymentsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38751A1B-B7A5-4D7F-B31E-CA98047CBAB9}|Payments.Application\\Payments.Application.csproj|c:\\users\\dell\\source\\repos\\paymentsportal\\paymentsportal\\payments.application\\services\\paymentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38751A1B-B7A5-4D7F-B31E-CA98047CBAB9}|Payments.Application\\Payments.Application.csproj|solutionrelative:payments.application\\services\\paymentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Payments.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Api\\appsettings.json",
+              "RelativeToolTip": "Payments.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-17T13:29:32.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Domain\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "Payments.Domain\\Models\\Payment.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Domain\\Models\\Payment.cs",
+              "RelativeToolTip": "Payments.Domain\\Models\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T13:26:56.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PaymentUpdateRequest.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Application\\Dtos\\PaymentUpdateRequest.cs",
+              "RelativeDocumentMoniker": "Payments.Application\\Dtos\\PaymentUpdateRequest.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Application\\Dtos\\PaymentUpdateRequest.cs",
+              "RelativeToolTip": "Payments.Application\\Dtos\\PaymentUpdateRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:43:05.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Domain\\Entities\\Payment.cs",
+              "RelativeDocumentMoniker": "Payments.Domain\\Entities\\Payment.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Domain\\Entities\\Payment.cs",
+              "RelativeToolTip": "Payments.Domain\\Entities\\Payment.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:41:32.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Payments.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Api\\Program.cs",
+              "RelativeToolTip": "Payments.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:40:19.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PaymentsController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Api\\Controllers\\PaymentsController.cs",
+              "RelativeDocumentMoniker": "Payments.Api\\Controllers\\PaymentsController.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Api\\Controllers\\PaymentsController.cs",
+              "RelativeToolTip": "Payments.Api\\Controllers\\PaymentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T12:18:54.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Payments.Api\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Api\\appsettings.Development.json",
+              "RelativeToolTip": "Payments.Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-17T12:52:01.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PaymentResponse.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Application\\Dtos\\PaymentResponse.cs",
+              "RelativeDocumentMoniker": "Payments.Application\\Dtos\\PaymentResponse.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Application\\Dtos\\PaymentResponse.cs",
+              "RelativeToolTip": "Payments.Application\\Dtos\\PaymentResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:43:33.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PaymentCreateRequest.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Application\\Dtos\\PaymentCreateRequest.cs",
+              "RelativeDocumentMoniker": "Payments.Application\\Dtos\\PaymentCreateRequest.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Application\\Dtos\\PaymentCreateRequest.cs",
+              "RelativeToolTip": "Payments.Application\\Dtos\\PaymentCreateRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:42:41.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IPaymentValidator.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Application\\Contracts\\IPaymentValidator.cs",
+              "RelativeDocumentMoniker": "Payments.Application\\Contracts\\IPaymentValidator.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Application\\Contracts\\IPaymentValidator.cs",
+              "RelativeToolTip": "Payments.Application\\Contracts\\IPaymentValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:44:53.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IPaymentsService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Application\\Contracts\\IPaymentsService.cs",
+              "RelativeDocumentMoniker": "Payments.Application\\Contracts\\IPaymentsService.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Application\\Contracts\\IPaymentsService.cs",
+              "RelativeToolTip": "Payments.Application\\Contracts\\IPaymentsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:44:07.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IPaymentsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Application\\Contracts\\IPaymentsRepository.cs",
+              "RelativeDocumentMoniker": "Payments.Application\\Contracts\\IPaymentsRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Application\\Contracts\\IPaymentsRepository.cs",
+              "RelativeToolTip": "Payments.Application\\Contracts\\IPaymentsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:45:28.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IPaymentReferenceGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Application\\Contracts\\IPaymentReferenceGenerator.cs",
+              "RelativeDocumentMoniker": "Payments.Application\\Contracts\\IPaymentReferenceGenerator.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Application\\Contracts\\IPaymentReferenceGenerator.cs",
+              "RelativeToolTip": "Payments.Application\\Contracts\\IPaymentReferenceGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:44:33.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Payments.Infrastructure",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Infrastructure\\Payments.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Payments.Infrastructure\\Payments.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Infrastructure\\Payments.Infrastructure.csproj",
+              "RelativeToolTip": "Payments.Infrastructure\\Payments.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-17T13:21:55.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Payments.Domain",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Domain\\Payments.Domain.csproj",
+              "RelativeDocumentMoniker": "Payments.Domain\\Payments.Domain.csproj",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Domain\\Payments.Domain.csproj",
+              "RelativeToolTip": "Payments.Domain\\Payments.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-17T13:21:51.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Payments.Application",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Application\\Payments.Application.csproj",
+              "RelativeDocumentMoniker": "Payments.Application\\Payments.Application.csproj",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Application\\Payments.Application.csproj",
+              "RelativeToolTip": "Payments.Application\\Payments.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-17T13:21:46.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Payments.Api",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Api\\Payments.Api.csproj",
+              "RelativeDocumentMoniker": "Payments.Api\\Payments.Api.csproj",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Api\\Payments.Api.csproj",
+              "RelativeToolTip": "Payments.Api\\Payments.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-17T13:21:38.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PaymentsDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Infrastructure\\Persistence\\PaymentsDbContext.cs",
+              "RelativeDocumentMoniker": "Payments.Infrastructure\\Persistence\\PaymentsDbContext.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Infrastructure\\Persistence\\PaymentsDbContext.cs",
+              "RelativeToolTip": "Payments.Infrastructure\\Persistence\\PaymentsDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:53:23.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PaymentsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Infrastructure\\Repositories\\PaymentsRepository.cs",
+              "RelativeDocumentMoniker": "Payments.Infrastructure\\Repositories\\PaymentsRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Infrastructure\\Repositories\\PaymentsRepository.cs",
+              "RelativeToolTip": "Payments.Infrastructure\\Repositories\\PaymentsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:55:07.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PaymentReferenceGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Infrastructure\\Services\\PaymentReferenceGenerator.cs",
+              "RelativeDocumentMoniker": "Payments.Infrastructure\\Services\\PaymentReferenceGenerator.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Infrastructure\\Services\\PaymentReferenceGenerator.cs",
+              "RelativeToolTip": "Payments.Infrastructure\\Services\\PaymentReferenceGenerator.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:56:16.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PaymentsService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Application\\Services\\PaymentsService.cs",
+              "RelativeDocumentMoniker": "Payments.Application\\Services\\PaymentsService.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Application\\Services\\PaymentsService.cs",
+              "RelativeToolTip": "Payments.Application\\Services\\PaymentsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:47:18.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PaymentValidator.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Application\\Services\\PaymentValidator.cs",
+              "RelativeDocumentMoniker": "Payments.Application\\Services\\PaymentValidator.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\PaymentsPortal\\PaymentsPortal\\Payments.Application\\Services\\PaymentValidator.cs",
+              "RelativeToolTip": "Payments.Application\\Services\\PaymentValidator.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAiwBIAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T11:46:06.069Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
