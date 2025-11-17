@@ -1,0 +1,47 @@
+<section class="page">
+  <div class="page__header">
+    <div>
+      <p class="page__eyebrow">Payments</p>
+      <h1 class="page__title">Payment List</h1>
+    </div>
+    <button type="button" class="primary-btn" (click)="goToCreate()" aria-label="Create Payment">
+      <span class="plus">+</span>
+      Create Payment
+    </button>
+  </div>
+
+  <div class="panel" *ngIf="loading">Loading payments…</div>
+
+  <div class="panel empty" *ngIf="!loading && payments.length === 0">
+    <div>No payments yet.</div>
+    <button type="button" class="link-btn" (click)="goToCreate()">Create your first payment</button>
+  </div>
+
+  <div class="table-wrapper" *ngIf="!loading && payments.length > 0">
+    <table class="payments-table">
+      <thead>
+        <tr>
+          <th>Reference</th>
+          <th>Amount</th>
+          <th>Currency</th>
+          <th>Client Request Id</th>
+          <th>Created</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let payment of payments">
+          <td data-label="Reference">{{ payment.reference }}</td>
+          <td data-label="Amount">{{ payment.amount | number : '1.2-2' }}</td>
+          <td data-label="Currency">{{ payment.currency }}</td>
+          <td data-label="Client Request Id" class="mono">{{ payment.clientRequestId }}</td>
+          <td data-label="Created">{{ payment.createdAt | date : 'medium' }}</td>
+          <td class="actions">
+            <button type="button" class="link-btn" (click)="editPayment(payment)">Edit</button>
+            <button type="button" class="link-btn danger" (click)="deletePayment(payment)">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>

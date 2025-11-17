@@ -1,0 +1,60 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #0f172a;
+  background: #f8fafc;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 1rem clamp(1rem, 2vw, 1.5rem);
+  background: #0f172a;
+  color: #f8fafc;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  flex-wrap: wrap;
+}
+
+.app-header__title {
+  font-size: clamp(1.1rem, 2vw + 0.5rem, 1.5rem);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+.app-header__link {
+  color: #38bdf8;
+  text-decoration: none;
+  font-weight: 600;
+  border: 1px solid rgba(56, 189, 248, 0.4);
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.app-header__link:hover {
+  color: #0ea5e9;
+  border-color: rgba(14, 165, 233, 0.8);
+  background: rgba(56, 189, 248, 0.08);
+  text-decoration: underline;
+}
+
+.app-content {
+  width: min(1100px, 100%);
+  margin: 0 auto;
+  padding: clamp(1rem, 2vw, 1.5rem);
+}
+
+@media (max-width: 640px) {
+  .app-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .app-header__link {
+    width: 100%;
+    text-align: center;
+  }
+}
